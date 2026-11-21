@@ -3,7 +3,7 @@
 # Archivo: ejercicio7_exploracion.py
 # Curso: SOFT-01 Principios de Programación 1
 # Sección: SCV0
-# Integrante: Josselinne Monge Picado
+# Integrantes: Samuel Castillo Maroto, Josseline Monge Picado, Anthony Tovar Araya
 # Versión: 1.0
 # Descripción: Programa para realizar actividades de
 # exploración científica, controlar los recursos disponibles
