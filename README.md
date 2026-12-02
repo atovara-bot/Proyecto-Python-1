@@ -4,4 +4,4 @@
 # Proyecto de Misión Espacial
 # ----------------------------------
 
-# Solo está el avance 1 de momento.
+# Ya está todo el proyecto
